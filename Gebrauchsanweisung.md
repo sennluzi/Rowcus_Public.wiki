@@ -8,7 +8,7 @@
 
 4. Vom Handy aus die Webseite `http://192.168.4.1:5000` öffnen.
 
-Gewünschte Modi wählen (siehe unten)
+5. Gewünschte Modi wählen (siehe unten)
 
 # Betriebsmodi
 
