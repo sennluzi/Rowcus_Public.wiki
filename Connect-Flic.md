@@ -1,4 +1,4 @@
-Lade die Flic-App herunter (Für [Android](https://play.google.com/store/apps/details?id=io.flic.app) oder [iOS](For iOS: https://apps.apple.com/us/app/flic-app/id977593793))
+Lade die Flic-App herunter (Für [Android](https://play.google.com/store/apps/details?id=io.flic.app) oder [iOS](For iOS: https://apps.apple.com/us/app/flic-app/id977593793) )
 
 Verbinde dein Flic-Button mit deinem Phone in der App.
 
