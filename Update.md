@@ -1,5 +1,6 @@
 Um ein Update durchzuführen, brauchst du das update-Skript von uns (ein File namens "update.py"). Speichere dieses in einem beliebigen Ordner ab.
 
+(umschreiben mit cd dorthin wechseln)
 1. Öffne das Terminal in dem gleichen Ordner, wie sich auch die Datei "update.py" befindet.
 
 Für Windows:
