@@ -12,3 +12,4 @@ Für Mac:
 ![](https://www.howtogeek.com/wp-content/uploads/2015/02/img_54e620ce41db8.jpg)
 
 2. Führe den folgenden Befehl aus: `sudo python update.py`. Das Update dauert ca. 10min. Das Update ist abgeschlossen, die Zeile `Update Done!` in die Konsole geschrieben wurde.
+
