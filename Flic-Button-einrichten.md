@@ -10,7 +10,7 @@ Füge die folgenden Click-, Double-Click- und Hold-Aktionen zu deinem Button in 
   * für Click: http://192.168.4.1:5000/click
   * für Double Click: http://192.168.4.1:5000/dblclick
   * für Hold: http://192.168.4.1:5000/hold
-4. Deaktiviere den Slider "Validate certificates" am Ende der Seite
+4. Deaktiviere den Slider "Validate certificates" am Ende der Seite (falls vorhanden)
 3. Speichere die Aktion, indem du auf "Save Action" klickst
 
 Der Screen sollte am Schluss wiefolgt aussehen:
