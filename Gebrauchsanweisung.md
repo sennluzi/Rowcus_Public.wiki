@@ -1,6 +1,6 @@
 1. Den Rowcus auf die Halterung stellen. Das Licht beginnt zu leuchten. Nach 1-2 Minuten beginnt das blaue (bei Rowcus3 und Rowcus4 grün) Licht zu leuchten. Das "Knacken" der Lautsprecher beim Aufstarten ist normal.
 
-2. Das Handy mit dem WLAN "RowcusX", wobei X die Nummer deines Rowcus ist, verbinden.
+2. Das Handy mit dem WLAN "RowcusX", wobei X die Nummer deines Rowcus ist, verbinden. Das Passwort ist "rowcusrowcus"
 
 (Falls Rowcus im normalen Modus verwendet wird, kann Schritt 3 übersprungen werden)
 
