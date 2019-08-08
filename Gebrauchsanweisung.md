@@ -46,6 +46,8 @@ Der Algorithmus läuft in dieszem Modus auf einem sehr sensitiven Level ( = er p
 
 # Troubleshooting
 
+Falls ein Problem auftaucht, welches nicht hier aufgelistet wurde, dann erstelle ein neues "Issue" auf folgender Seite: [https://github.com/sennluzi/Rowcus_Public/issues](https://github.com/sennluzi/Rowcus_Public/issues). Du kannst dich auch mit Kai und Luzi in Verbindung setzen.
+
 **Wenn ich den Rowcus auf die Halterung stelle, stellt das Licht entweder gar nicht an, oder erlischt wieder, bevor das blaue Licht erscheint**
 
 Lade den Rowcus ganz auf. Falls das Problem dann immer noch existiert, setze dich mit Kai oder Luzi in Verbindung.
