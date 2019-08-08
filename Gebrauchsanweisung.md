@@ -30,15 +30,19 @@ Ein Szenario (oder "Run") ist eine kurze Sequenz von einer interessanten Situati
 
 Um einen solchen Run zu starten, halte den Flic gedrückt. Rowcus gibt ein Signal von sich, sobald der Start des Runs registriert wurde. Danach kannst du deine Situation fahren. Durch drücken des Flics (oder der Tasten auf der App) zeigst du Rowcus, wie er zu piepen hat. Um einen Run abzuschliessen, musst du den Flic nochmals lange gedrückt halten.
 
-Halten: Run starten resp. Run beenden.
+**Halten**: Run starten resp. Run beenden.
 
-Einfach-Klick: Eskalieren = Erhöhen der Warnstufe (von _nichts_ zu _warnen_; von _warnen_ zu _Notstopp_). Falls man schon im _Notstopp_-Modus ist, kann durch einfach-klicken zu _nichts_ zurückgekehrt werden.
+**Einfach-Klick**: Eskalieren = Erhöhen der Warnstufe (von _nichts_ zu _warnen_; von _warnen_ zu _Notstopp_). Falls man schon im _Notstopp_-Modus ist, kann durch einfach-klicken zu _nichts_ zurückgekehrt werden.
 
-Doppel-Klick: Deeskalieren = Verringern der Warnstufe (von _Notstopp_ zu _warnen_; von _warnen_ zu _nichts_). Falls man schon im _nichts_-Modus ist, kann durch doppel-klicken zu _Nostopp_ gewechselt werden.
+**Doppel-Klick**: Deeskalieren = Verringern der Warnstufe (von _Notstopp_ zu _warnen_; von _warnen_ zu _nichts_). Falls man schon im _nichts_-Modus ist, kann durch doppel-klicken zu _Nostopp_ gewechselt werden.
 
-Dreifach-Klick: Run verwerfen. Wenn du einen Fehler gedrückt hast, kannst du den Run mit einem Dreifach-Klick verwerfen. Die Klicks in diesem Run werden nicht gespeichert und du kannst nun erneut einen Run starten.
+**Dreifach-Klick**: Run verwerfen. Wenn du einen Fehler gedrückt hast, kannst du den Run mit einem Dreifach-Klick verwerfen. Die Klicks in diesem Run werden nicht gespeichert und du kannst nun erneut einen Run starten.
 
 **Bemerkung**: Ein Run kann gut auch gar keinen Klick enthalten, sondern nur "Run starten" und "Run beenden". z.B. wenn an einem Objekt vorbeigefahren wird und man zeigen möchte, dass Rowcus dann nie piepen soll.
+
+## Snooze
+
+Der Algorithmus läuft in dieszem Modus auf einem sehr sensitiven Level ( = er piept (zu) oft). Durch einfaches Klicken des Flics (oder des Buttons in der App) kann Rowcus für einige Sekunden stummgeschaltet werden, wenn er fälschlicherweise gepiept hat.
 
 # Troubleshooting
 
