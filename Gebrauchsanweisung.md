@@ -14,7 +14,7 @@
 
 ## Standart
 
-Rowcus piept, so wie die aktuelle Konfiguration geladen ist. Ein Handy ist dazu nicht notwendig und die obigen Schritte 2-4 können weggelassen werden. Rowcus draufsetzen, aufs blaue Licht warten und losfahren!
+Rowcus piept, so wie die aktuelle Konfiguration geladen ist. Ein Handy ist dazu nicht notwendig und die obigen Schritte 2-4 können weggelassen werden. Rowcus draufsetzen, aufs blaue Licht warten und losfahren! Die Konfiguration wird vom letzten Mal übernommen.
 
 ## Sensitivity Levels
 
@@ -38,3 +38,6 @@ Dies ist normal und kann ignoriert werden.
 
 Stelle sicher, dass Rowcus voll aufgestartet ist (grünes Licht leuchtet). Falls es dann immer noch nicht erscheint, setze dich mit Kai oder Luzi in Verbindung.
 
+**Rowcus piept nicht (auch kein Aufstart-Sound)**
+
+Die Lautstärke ist möglicherweise auf 0 eingestellt. Starte Rowcus bis das blaue Licht leuchtet, warte noch weitere 10s und verbinde dich mit dem Smartphone mit dem Rowcus-Wifi (siehe Schritte 1+2 oben). Öffne die App (Schritt 4 oben). Klicke auf **Run Rowcus with different sensitivity levels** und scheibe den "Volume"-Schieberegler auf die gewünschte Lautstärke (0=stumm, 1=volle Lautstärke)
