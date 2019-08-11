@@ -44,6 +44,8 @@ Um einen solchen Run zu starten, halte den Flic gedrückt. Rowcus gibt ein Signa
 
 Der Algorithmus läuft in dieszem Modus auf einem sehr sensitiven Level ( = er piept (zu) oft). Durch einfaches Klicken des Flics (oder des Buttons in der App) kann Rowcus für einige Sekunden stummgeschaltet werden, wenn er fälschlicherweise gepiept hat.
 
+**Bemerkung:** Falls Rowcus vor einem Schwan / Ente warnt, diese bitte nicht snoozen (da wir nicht fälschlicherweise Schwimmer ignorieren möchten - welche auf dem Radar ähnlich aussehen). Falls möglich, den Snooze-Modus auch wieder verlassen vor dem Anlegen am Steg. Dazu muss man jedoch das Handy bedienen und oben auf "Back" klicken. Falls dies aus rudertechnischen Gründen nicht gemacht werden kann, bitte den Steg einfach nicht snoozen, sondern Rowcus piepen lassen.
+
 # Troubleshooting
 
 Falls ein Problem auftaucht, welches nicht hier aufgelistet wurde, dann erstelle ein neues "Issue" auf folgender Seite: [https://github.com/sennluzi/Rowcus_Public/issues](https://github.com/sennluzi/Rowcus_Public/issues). Du kannst dich auch mit Kai und Luzi in Verbindung setzen.
