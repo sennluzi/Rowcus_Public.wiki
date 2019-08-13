@@ -46,6 +46,10 @@ Der Algorithmus läuft in dieszem Modus auf einem sehr sensitiven Level ( = er p
 
 **Bemerkung:** Falls Rowcus vor einem Schwan / Ente warnt, diese bitte nicht snoozen (da wir nicht fälschlicherweise Schwimmer ignorieren möchten - welche auf dem Radar ähnlich aussehen). Falls möglich, den Snooze-Modus auch wieder verlassen vor dem Anlegen am Steg. Dazu muss man jedoch das Handy bedienen und oben auf "Back" klicken. Falls dies aus rudertechnischen Gründen nicht gemacht werden kann, bitte den Steg einfach nicht snoozen, sondern Rowcus piepen lassen.
 
+# Nach dem Gebrauch
+
+Nach hohem Wellengang (wenn der Rowcus überspült wurde), müssen die drei Imbus-Schrauben aufgeschraubt werden und der Deckel (mit der ganzen Elektronik) ca. 1cm herausgehoben werden und so gelagert werden. Beim erneuten Zusammensetzen so zirkeln, dass ein (von aussen nicht sichtbarer) Stift in ein Loch im Boden eingeführt wird (braucht etwas Fingerspitzengefühl!). Bitte keine rohe Gewalt anwenden.
+
 # Troubleshooting
 
 Falls ein Problem auftaucht, welches nicht hier aufgelistet wurde, dann erstelle ein neues "Issue" auf folgender Seite: [https://github.com/sennluzi/Rowcus_Public/issues](https://github.com/sennluzi/Rowcus_Public/issues). Du kannst dich auch mit Kai und Luzi in Verbindung setzen.
