@@ -4,7 +4,7 @@ Verbinde dein Flic-Button mit deinem Phone in der App.
 
 Füge die folgenden Click-, Double-Click- und Hold-Aktionen zu deinem Button in der Flic-App hinzu:
 
-1. Wähle die Aktion "Internet Request" aus. Auf Android ist diese in der Kategorie "Tools" zu finden. Auf dem iPhone unter "Advanced".
+1. Wähle die Aktion "Internet Request" aus. Auf Android ist diese in der Kategorie "Tools" zu finden. Auf dem iPhone klickt ihr am besten oben rechts auf das Such-Icon (Lupe) und tippt "Internet" ein. Dann taucht die Aktion "Internet Request auf".
 2. Wähle "GET"
 3. Füge die folgende URL ein:
   * für Click: http://192.168.4.1:5000/click
