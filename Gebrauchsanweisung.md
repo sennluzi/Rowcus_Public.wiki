@@ -6,7 +6,7 @@
 
 3. Bluetooth am Handy einschalten und in der Flic-App überprüfen, dass der Flic-Button korrekt verbunden ist.
 
-4. Vom Handy aus die Webseite `http://192.168.4.1:5000` öffnen.
+4. Vom Handy aus die Webseite `http://192.168.4.1:5000` öffnen. (am besten gleich als Lesezeichen / auf dem Homescreen speichern)
 
 5. Gewünschte Modi wählen (siehe unten)
 
