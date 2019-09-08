@@ -9,4 +9,5 @@ Mind. Firmware 0.1.8 erforderlich
 7. `./flic_simpleclient/simpleclient localhost` ausführen
 8. `startScanWizard` eintippen
 9. Den Flic einmal drücken. Falls der Flic schon einmal mit einem anderen Gerät verbunden war, erscheint die Meldung, dass man den Flic zusätzlich für 7s drücken soll um ihn wieder öffentlich zu machen. Danach ist der Flic verbunden.
-10. Uodate-Netzwerk beenden und Rowcus neustarten. 
+10. Mit Ctrl+C den Flic-Dialog beenden. 
+11. Uodate-Netzwerk beenden und Rowcus neustarten. 
