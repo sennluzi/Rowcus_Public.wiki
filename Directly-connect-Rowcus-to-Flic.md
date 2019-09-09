@@ -10,4 +10,4 @@ Mind. Firmware 0.1.8 erforderlich
 8. `./flic_simpleclient/simpleclient localhost` ausführen
 9. `startScanWizard` eintippen
 10. Den Flic einmal drücken. Falls der Flic schon einmal mit einem anderen Gerät verbunden war, erscheint die Meldung, dass man den Flic zusätzlich für 7s drücken soll um ihn wieder öffentlich zu machen. Danach ist der Flic verbunden.
-11. Mit Ctrl+C den Flic-Dialog beenden. Und mit `sudo reboot` Rowcus neustarten und Update-Netzwerk beenden. 
+11. Mit Ctrl+C den Flic-Dialog beenden. Und mit `sudo reboot` Rowcus neustarten. Gleich danach das Update-Netzwerk beenden. 
